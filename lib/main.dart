@@ -1,9 +1,21 @@
 
 import 'package:flutter/material.dart';
 import 'components.dart';
-void main() {
-  runApp(const MyInstagramApp());
+import 'package:sentry_flutter/sentry_flutter.dart';
+/*Future<void>*/ main(){ /*async{*/
+ /* await SentryFlutter.init(
+      (option){
+        options.dsn='';
+        options.tracesSampleRate=1.0;
+        appRunner:()=>*/runApp(const MyApp());
+
 }
+
+
+       /* );
+      }*/
+
+
 class MyInstagramApp extends StatelessWidget {
   const MyInstagramApp({super.key});
   @override
