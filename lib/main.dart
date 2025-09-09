@@ -2,12 +2,12 @@
 import 'package:flutter/material.dart';
 import 'components.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
-/*Future<void>*/ main(){ /*async{*/
+/*Future<void>*/void main(){ /*async{*/
  /* await SentryFlutter.init(
       (option){
         options.dsn='';
         options.tracesSampleRate=1.0;
-        appRunner:()=>*/runApp(const MyApp());
+        appRunner:()=>*/runApp(const MyInstagramApp());
 
 }
 
